@@ -1,0 +1,12 @@
+{
+  "name": "otaku-palace",
+  "version": "1.0.0",
+  "description": "Anime merchandise store",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

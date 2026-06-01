@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Itachi Uchiha Sword Replica",
+    "price": 3499
+  },
+  {
+    "id": 2,
+    "name": "Levi Ackerman Action Figure",
+    "price": 1999
+  },
+  {
+    "id": 3,
+    "name": "Ryomen Sukuna Poster",
+    "price": 399
+  },
+  {
+    "id": 4,
+    "name": "Kiyotaka Ayanokoji Figure",
+    "price": 2499
+  },
+  {
+    "id": 5,
+    "name": "Zoro Katana Miniature",
+    "price": 2999
+  },
+  {
+    "id": 6,
+    "name": "Luffy Straw Hat",
+    "price": 799
+  }
+]

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Otaku Palace</title>
+</head>
+<body>
+
+    <h1>Otaku Palace</h1>
+    <h3>Your Anime Merchandise Store</h3>
+
+    <button onclick="loadProducts()">
+        Show Products
+    </button>
+
+    <ul id="products"></ul>
+
+    <script>
+        async function loadProducts() {
+
+            const response = await fetch('/api/products');
+            const products = await response.json();
+
+            let html = "";
+
+            products.forEach(product => {
+                html += `<li>
+                    ${product.name} - ₹${product.price}
+                </li>`;
+            });
+
+            document.getElementById("products").innerHTML = html;
+        }
+    </script>
+
+</body>
+</html>
